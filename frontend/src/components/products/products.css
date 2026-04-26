@@ -1,0 +1,13 @@
+.card {
+    padding: 10px;
+  color: white;
+  display: flex;
+  width: 250px;
+  background: rgb(9, 5, 71);
+  align-items: start;
+  flex-direction: column;
+
+  span {
+     color: rgb(186, 186, 186) ;
+  }
+}
